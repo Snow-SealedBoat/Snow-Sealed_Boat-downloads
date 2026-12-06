@@ -1,6 +1,6 @@
 # Snow-Sealed Boat 下载与安装
 
-本仓库提供 Snow-Sealed Boat 的公开安装脚本和发布产物。当前版本为 **v2.8.1**；Linux 安装脚本会读取最新正式 Release，后续发布时安装的是当时的最新版本。
+本仓库提供 Snow-Sealed Boat 的公开安装脚本和发布产物。Linux 安装脚本会读取最新正式 Release，后续发布时安装的是当时的最新版本。v2.9.0 发布后，旧设备必须升级并通过可信控制台重新获取接入配置。
 
 ## Linux 一键安装（x86_64）
 
@@ -26,7 +26,7 @@ sudo bash /tmp/snow-sealed-boat-install.sh install
 sudo bash /tmp/snow-sealed-boat-install.sh update
 ```
 
-其他选项可运行 bash /tmp/snow-sealed-boat-install.sh help。安装和更新需要访问 GitHub；脚本不固定版本，指定版本可从 [v2.8.1 Release](https://github.com/Snow-SealedBoat/Snow-Sealed_Boat-downloads/releases/tag/v2.8.1) 下载 Linux 压缩包并手动安装。
+其他选项可运行 bash /tmp/snow-sealed-boat-install.sh help。安装和更新需要访问 GitHub；脚本不固定版本，指定版本可从公开仓库的对应 Release 下载 Linux 压缩包并手动安装。
 
 ## Windows 与校验
 
